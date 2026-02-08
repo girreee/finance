@@ -1,0 +1,22 @@
+{
+  "gym": {
+    "streak": 0,
+    "last": "",
+    "created": "2026-02-08"
+  },
+  "football": {
+    "streak": 0,
+    "last": "",
+    "created": "2026-02-08"
+  },
+  "reading": {
+    "streak": 0,
+    "last": "",
+    "created": "2026-02-08"
+  },
+  "shop": {
+    "streak": 0,
+    "last": "",
+    "created": "2026-02-08"
+  }
+}

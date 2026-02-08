@@ -1,0 +1,52 @@
+[
+  {
+    "user": "DONE GYM",
+    "bot": "\u2753 Habit **'gym'** not found. Add it first with: **add gym**",
+    "timestamp": "2026-02-08T23:26:25.184413"
+  },
+  {
+    "user": "ADD GYM",
+    "bot": "\u2705 Habit **'gym'** added successfully! Start building your streak today. \ud83d\ude80",
+    "timestamp": "2026-02-08T23:26:32.448557"
+  },
+  {
+    "user": "ADD FOOTBALL",
+    "bot": "\u2705 Habit **'football'** added successfully! Start building your streak today. \ud83d\ude80",
+    "timestamp": "2026-02-08T23:26:40.874138"
+  },
+  {
+    "user": "SHOW",
+    "bot": "\ud83d\udcca **Your Habits:**\n\n\u2b50 **gym** \u2014 0 day streak\n\u2b50 **football** \u2014 0 day streak\n",
+    "timestamp": "2026-02-08T23:26:49.403205"
+  },
+  {
+    "user": "SHOW",
+    "bot": "\ud83d\udcca **Your Habits:**\n\n\u2b50 **gym** \u2014 0 day streak\n\u2b50 **football** \u2014 0 day streak\n",
+    "timestamp": "2026-02-08T23:26:57.888225"
+  },
+  {
+    "user": "add reading",
+    "bot": "\u2705 Habit **'reading'** added successfully! Start building your streak today. \ud83d\ude80",
+    "timestamp": "2026-02-08T23:37:39.254775"
+  },
+  {
+    "user": "add gym",
+    "bot": "\u2705 Habit **'gym'** added successfully! Start building your streak today. \ud83d\ude80",
+    "timestamp": "2026-02-08T23:37:45.861785"
+  },
+  {
+    "user": "add shop",
+    "bot": "\u2705 Habit **'shop'** added successfully! Start building your streak today. \ud83d\ude80",
+    "timestamp": "2026-02-08T23:37:51.062202"
+  },
+  {
+    "user": "show",
+    "bot": "\ud83d\udcca **Your Habits:**\n\n\u2b50 **gym** \u2014 0 day streak\n\u2b50 **football** \u2014 0 day streak\n\u2b50 **reading** \u2014 0 day streak\n\u2b50 **shop** \u2014 0 day streak\n",
+    "timestamp": "2026-02-08T23:38:02.803706"
+  },
+  {
+    "user": "feeling sad",
+    "bot": "\ud83e\udd16 Try commands like: **add reading**, **done gym**, **show**, or **motivate**",
+    "timestamp": "2026-02-08T23:38:41.406675"
+  }
+]
